@@ -1,0 +1,50 @@
+{
+  "id": "N02",
+  "title": "Display asset preflight",
+  "prompt": "Check four Display images before upload.",
+  "left_title": "Manual inspection",
+  "right_title": "Local preflight CLI",
+  "left_steps": [
+    "Open each PNG and inspect dimensions",
+    "Check aspect ratio and file size",
+    "Record each upload decision"
+  ],
+  "right_steps": [
+    "Select the same four PNGs",
+    "Run preflight.py to classify each file"
+  ],
+  "left_note": "Check each image against the same profile.",
+  "right_note": "Synthetic files checked locally in one run.",
+  "right_kind": "verified_local",
+  "result_title": "Google Display landscape profile",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Landscape PNG",
+      "PASS"
+    ],
+    [
+      "Square PNG",
+      "ASPECT"
+    ],
+    [
+      "Oversize / broken",
+      "BYTES / UNKNOWN"
+    ]
+  ],
+  "evidence": "README.md#quick-start; preflight.py; examples/*.png",
+  "icon": "googleads.png",
+  "left_action": "files",
+  "files": [
+    "landscape.png",
+    "square.png"
+  ],
+  "left_origin": "Files shown: 2 of 4",
+  "left_target": "Image review",
+  "left_button": "Inspect assets",
+  "right_actor": "PNG preflight CLI",
+  "right_state": "Four sample PNGs selected",
+  "right_button": "Check images",
+  "right_progress": "Checking PNG profiles",
+  "right_done": "Four statuses reported"
+}

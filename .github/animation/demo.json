@@ -1,0 +1,27 @@
+{
+  "title": "Preflight display PNGs",
+  "mode": "Local Python / Google responsive display landscape profile",
+  "command": "python -B preflight.py examples/landscape.png examples/square.png examples/oversize.png examples/broken.png",
+  "result": [
+    [
+      "green",
+      "landscape.png: PASS"
+    ],
+    [
+      "amber",
+      "square.png: ASPECT"
+    ],
+    [
+      "amber",
+      "oversize.png: BYTES"
+    ],
+    [
+      "amber",
+      "broken.png: UNKNOWN"
+    ]
+  ],
+  "exit_code": 1,
+  "footer": "Selected JSON fields from the four synthetic files.",
+  "alt": "The preflight labels the four PNGs PASS, ASPECT, BYTES and UNKNOWN.",
+  "capture_source_commit": "042aff3365b95307f45a38b810d27695569cf5f1"
+}

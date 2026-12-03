@@ -1,0 +1,58 @@
+{
+  "id": "N02",
+  "title": "Display asset preflight",
+  "prompt": "Check four Display images before upload.",
+  "left_title": "Manual inspection",
+  "right_title": "Ryze AI + local workflow",
+  "left_steps": [
+    "Retrieve landscape.png",
+    "Retrieve square.png",
+    "Retrieve oversize.png"
+  ],
+  "right_steps": [
+    "Select the same four PNGs",
+    "Run preflight.py to classify each file"
+  ],
+  "left_note": "Check each image against the same profile.",
+  "right_note": "Synthetic files checked locally in one run.",
+  "right_kind": "related",
+  "result_title": "Google Display landscape profile",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "Landscape PNG",
+      "PASS"
+    ],
+    [
+      "Square PNG",
+      "ASPECT"
+    ],
+    [
+      "Oversize / broken",
+      "BYTES / UNKNOWN"
+    ]
+  ],
+  "evidence": "README.md#quick-start; preflight.py; examples/*.png",
+  "icon": "googleads.png",
+  "left_action": "files",
+  "files": [
+    "landscape.png",
+    "square.png",
+    "oversize.png"
+  ],
+  "left_origin": "Files shown: 2 of 4",
+  "left_target": "Image review",
+  "left_button": "Inspect assets",
+  "right_actor": "Ryze AI",
+  "right_state": "Connected in sample",
+  "right_button": "Check images",
+  "right_progress": "Use campaign context alongside local image validation",
+  "right_done": "Use campaign context alongside local image validation",
+  "left_transfer_mode": "local",
+  "right_platform": "Google Ads",
+  "right_workflow": "related",
+  "right_prompt": "Check the campaign and recent delivery",
+  "right_connect_button": "Connect source",
+  "right_result_title": "Local result: Google Display landscape profile",
+  "right_result_context": "Local tool output"
+}
